@@ -15,7 +15,7 @@ Esta épica incluye el desarrollo de todo el módulo de registro de los usuarios
 
 | Feature      | Descripción     | Dispositivo |
 |--------------|-----------------|-------------|
-| Crear de proyecto |  | Web y móvil |
+| Crear proyecto |  | Web y móvil |
 | Crear equipo de trabajo del proyecto  |  | Web |
 | Agregar recursos al equipo de trabajo |  | Web y móvil |
 | Crear perfil de candidatos requeridos  |  | Web |
