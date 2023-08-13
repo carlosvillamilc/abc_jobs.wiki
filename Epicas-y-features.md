@@ -2,8 +2,8 @@
 Esta épica incluye el desarrollo de todo el módulo de registro de los usuarios de la plataforma como lo son los recursos y las empresas, incluyendo el registro de la informacion de los perfiles, y toda la documentación soporte. | Registro de una persona  | Se registra una persona.         
 | Feature      | Descripción     | Dispositivo |
 |--------------|-----------------|-------------|
-| Registro de una persona| Se registra una persona. | Web y móvil |
-| Registro de una empresa  | Se registra una empresa. | Web |
+| Registrar una persona| Se registra una persona. | Web y móvil |
+| Registrar una empresa  | Se registra una empresa. | Web |
 | Cargar documentos para hoja de vida   | Se registra una empresa. | Web y móvil |
 | Editar información de perfil de persona  | Se registra una empresa. | Web y móvil |
 | Editar información de perfil de empresa   | Se registra una empresa. | Web |
@@ -15,7 +15,7 @@ Esta épica incluye el desarrollo de todo el módulo de registro de los usuarios
 
 | Feature      | Descripción     | Dispositivo |
 |--------------|-----------------|-------------|
-| Creación de proyecto |  | Web y móvil |
+| Crear de proyecto |  | Web y móvil |
 | Crear equipo de trabajo del proyecto  |  | Web |
 | Agregar recursos al equipo de trabajo |  | Web y móvil |
 | Crear perfil de candidatos requeridos  |  | Web |
@@ -24,3 +24,19 @@ Esta épica incluye el desarrollo de todo el módulo de registro de los usuarios
 | Consultar la hoja de vida de cada candidato sugerido   |  | Web y móvil|
 | Seleccionar candidato para proyecto |  | Web y móvil|
 | Recibir notificación de nuevos posibles candidatos || Móvil |
+
+## Épica - Gestionar entrevistas
+
+| Feature      | Descripción     | Dispositivo |
+|--------------|-----------------|-------------|
+| Programar entrevista  |  | Web y móvil |
+| Agregar participantes a entrevista  |  | Web y móvil |
+| Consultar datos de entrevista |  |Web y móvil  |
+| Consultar resultado de entrevista  |  | Web y móvil |
+
+## Épica - Evaluar recursos
+
+| Feature      | Descripción     | Dispositivo |
+|--------------|-----------------|-------------|
+| Evaluar desempeño de recurso contratado   |  | Web y móvil |
+| Consultar evaluación de recurso   |  | Web y móvil |
