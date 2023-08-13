@@ -1,5 +1,5 @@
 ## Épica - Registro de usuarios en la plataforma
-Esta épica incluye el desarrollo de todo el módulo de registro de los usuarios de la plataforma como lo son los recursos y las empresas, incluyendo el registro de la informacion de los perfiles, y toda la documentación soporte. | Registro de una persona  | Se registra una persona.         
+Esta épica incluye el desarrollo de todo el módulo de registro de los usuarios de la plataforma como lo son los recursos y las empresas, incluyendo el registro de la informacion de los perfiles, y toda la documentación soporte.         
 | Feature      | Descripción     | Dispositivo |
 |--------------|-----------------|-------------|
 | Registrar una persona| Permite a un individuo crear un perfil personal en la plataforma. | Web y móvil |
@@ -12,7 +12,7 @@ Esta épica incluye el desarrollo de todo el módulo de registro de los usuarios
 | Establecer disponibilidad para contratación de persona   | Los individuos pueden establecer y mostrar su disponibilidad para ser contratados. | Web y móvil |
 
 ## Épica - Gestionar proyecto de contratación 
-
+Esta se centra en el proceso completo de contratación, desde la iniciación de un proyecto hasta la selección y asignación de candidatos. Las empresas pueden definir el perfil del candidato, crear equipos, filtrar y seleccionar candidatos, y recibir notificaciones. Esta epica es esencial para garantizar que las empresas encuentren y contraten a los candidatos más adecuados de manera eficiente.
 | Feature      | Descripción     | Dispositivo |
 |--------------|-----------------|-------------|
 | Crear proyecto | Iniciar un nuevo proceso de contratación para roles específicos | Web y móvil |
@@ -26,7 +26,7 @@ Esta épica incluye el desarrollo de todo el módulo de registro de los usuarios
 | Recibir notificación de nuevos posibles candidatos | Notificaciones cuando nuevos candidatos que cumplen con los criterios se registran o están disponibles. | Móvil |
 
 ## Épica - Gestionar entrevistas
-
+Este conjunto de funcionalidades se ocupa específicamente de la organización y revisión de entrevistas. Las empresas pueden programar entrevistas, agregar participantes, y luego revisar y registrar los resultados de esas entrevistas. La gestión eficiente de las entrevistas es crucial para el proceso de contratación, y esta epica garantiza que las empresas tengan todas las herramientas necesarias para llevar a cabo entrevistas efectivas.
 | Feature      | Descripción     | Dispositivo |
 |--------------|-----------------|-------------|
 | Programar entrevista  | Establecer una fecha y hora para entrevistar a un candidato. | Web y móvil |
@@ -35,7 +35,7 @@ Esta épica incluye el desarrollo de todo el módulo de registro de los usuarios
 | Consultar resultado de entrevista  | Revisar el feedback y la decisión tomada después de la entrevista. | Web y móvil |
 
 ## Épica - Evaluar recursos
-
+Una vez que los candidatos han sido contratados, esta epica se encarga de la evaluación y revisión del desempeño de esos individuos. Las empresas pueden evaluar a los empleados contratados y luego acceder a estas evaluaciones para futuras referencias. Esta funcionalidad asegura que las empresas mantengan un estándar de calidad y puedan tomar decisiones informadas sobre futuras contrataciones o promociones.
 | Feature      | Descripción     | Dispositivo |
 |--------------|-----------------|-------------|
 | Evaluar desempeño de recurso contratado   | Revisar y calificar el desempeño del candidato una vez que ha sido contratado. | Web y móvil |
