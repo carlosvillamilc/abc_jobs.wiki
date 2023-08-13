@@ -16,10 +16,11 @@ Esta épica incluye el desarrollo de todo el módulo de registro de los usuarios
 | Feature      | Descripción     | Dispositivo |
 |--------------|-----------------|-------------|
 | Creación de proyecto |  | Web y móvil |
-| Crear equipo de trabajo del proyecto  |  | Web |
-| Agregar recursos al equipo de trabajo | Se registra una empresa. | Web y móvil |
-| Crear perfil de candidatos requeridos  | Se registra una empresa. | Web y móvil |
-| Sugerir candidatos para el proyecto  | Se registra una empresa. | Web |
-| Filtrar candidatos de la búsqueda por diferentes criterios | Se registra una empresa. | Web y móvil |
-| Asignación de candidato al proyecto | Se registra una empresa. | Web |
-| Consultar la hoja de vida de cada candidato sugerido   | Se registra una empresa. | Web y móvil |
+| Crear equipo de trabajo del proyecto  |  | Web y móvil|
+| Agregar recursos al equipo de trabajo |  | Web y móvil |
+| Crear perfil de candidatos requeridos  |  | Web y móvil |
+| Filtrar candidatos de la búsqueda por diferentes criterios |  | Web y móvil |
+
+| Seleccionar candidato para proyecto |  | Web y móvil|
+| Consultar la hoja de vida de cada candidato sugerido   |  | Web y móvil|
+| Recibir notificación de nuevos posibles candidatos || Móvil |
