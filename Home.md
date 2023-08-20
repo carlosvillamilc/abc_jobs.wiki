@@ -5,4 +5,6 @@
 * [Tablero seguimiento proyecto](https://github.com/users/carlosvillamilc/projects/2/views/1)
 * [EDT-Arbol: ABC Jobs](https://drive.google.com/file/d/1Fy6YQu6346mCpKJ4aQdaN_14_JYtuuFX/view?usp=sharing)
 * [EDT-Tabular: ABC Jobs](https://drive.google.com/file/d/1zLbLZqCCnOv4o5lOIFz-QCMbMfciPLu4/view?usp=sharing)
+* [Documento - Visión de arquitectura](https://drive.google.com/file/d/1IlbY0wfoyGdsJca1Hmar5kz4qBO67RX_/view?usp=sharing)
+* [Hoja de trabajo: Objetivos, Restricciones y Requisitos de calidad](https://drive.google.com/file/d/107562WrsoEjuQyP_lrS8lnbBWbmhEJIh/view?usp=sharing)
 
