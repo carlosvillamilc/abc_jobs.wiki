@@ -8,4 +8,6 @@
 * [Documento - Visión de arquitectura](https://drive.google.com/file/d/1IlbY0wfoyGdsJca1Hmar5kz4qBO67RX_/view?usp=sharing)
 * [Hoja de trabajo: Objetivos, Restricciones y Requisitos de calidad](https://drive.google.com/file/d/107562WrsoEjuQyP_lrS8lnbBWbmhEJIh/view?usp=sharing)
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/c_borras_uniandes_edu_co/EQs6VXvu_tdLlAFBVLzSqmQBn0SZS2QD6QcPNYr15Ec-hQ?e=jsyznj)
+* [Definición de frameworks y ambientes](Definición de frameworks y ambientes)
+
 
