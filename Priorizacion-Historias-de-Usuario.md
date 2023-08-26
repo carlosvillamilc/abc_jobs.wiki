@@ -1,7 +1,7 @@
 ## Requerimientos
 | Identificador          | Nombre       | Descripción     | Responsable | 
 |------------------------|--------------|-----------------|-------------|
-| [GC01](GC01) | Registrar usuario | Como apostador quiero registrarme en la aplicación E-Porra para iniciar sesión y apostar en cualquier evento.|@c.borras| 
+| [HU4](https://proyectofinalg17.atlassian.net/browse/HU-4?atlOrigin=eyJpIjoiNzBmNDJjNDJjYTBjNDYxNWI1ZjBkNmVkNWI4M2E5NWMiLCJwIjoiaiJ9) | Registrar una persona| Como usuario (candidato) quiero poder registrarme a la plataforma, indicando mis datos personas, mi experiencia profesional y mis areas de interes para poder estar disponible en la plataforma y las empresas interesadas me puedan disponer de mis servicios.|| 
 | [GC02](GC02) | Nombre | Como apostador quiero iniciar en la aplicación E.Porra para apostar en cualquier evento. | @c.borras   | 
 | [GC03](GC03) | Cerrar sesión | Como apostador quiero cerrar la sesión para salir de la aplicación E-Porra. | @c.borras   |
 | [GC04](GC04) | Ver info de usuario | Como usuario quiero ver la información de mi cuenta para comprobar por si está correcta y actualizada | @p.mykoda   |
