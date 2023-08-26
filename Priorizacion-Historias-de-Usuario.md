@@ -1,0 +1,12 @@
+## Requerimientos
+| Identificador          | Nombre       | Descripción     | Responsable | 
+|------------------------|--------------|-----------------|-------------|
+| [GC01](GC01) | Registrar usuario | Como apostador quiero registrarme en la aplicación E-Porra para iniciar sesión y apostar en cualquier evento.|@c.borras| 
+| [GC02](GC02) | Nombre | Como apostador quiero iniciar en la aplicación E.Porra para apostar en cualquier evento. | @c.borras   | 
+| [GC03](GC03) | Cerrar sesión | Como apostador quiero cerrar la sesión para salir de la aplicación E-Porra. | @c.borras   |
+| [GC04](GC04) | Ver info de usuario | Como usuario quiero ver la información de mi cuenta para comprobar por si está correcta y actualizada | @p.mykoda   |
+| [GC05](GC05) | Actualizar información de usuario | Como usuario quiero actualizar la información de mi cuenta para poder manejar mis datos personales en caso de que se cambian | @p.mykoda |
+| [RA06](RA06) | Ver listado de apuestas realizadas por un apostador | Como apostador quiero ver el listado de apuestas que he realizado con detalle de: nombre del evento,  valor que aposté, estado del evento (abierto o cerrado) y la información que me indique si gané o perdí la apuesta. Lo anterior, con el fin de poder ver mi historial de apuestas. Esta HU es necesaria pues hace parte de las funcionalidades más importantes del sistema. | @al.cardona  |
+| [RA07](RA07) | Ver detalle de apuesta realizada por un apostador | Como apostador quiero ver el detalle de una apuesta realizada, incluyendo información como nombre del evento, el tipo de evento al que pertenece, competidor al que le aposté, probabilidad de ese competidor, el valor apostado, estado de la apuesta y la información que me indique si gané o perdí la apuesta y si es el caso el valor que gané. Esta HU es necesaria pues hace parte de las funcionalidades más importantes del sistema. | @al.cardona   |
+| [RN01](RN01) | Recibir notificaciones sobre el resultado de una apuesta | Como apostador quiero recibir notificaciones sobre el resultado de una apuesta especificando: nombre del evento e información indicando si gané o perdí la apuesta. Lo anterior, con el fin de tener una actualización en tiempo real de las apuestas realizadas. | @c.villamilc   |
+| [RN02](RN02) | Recibir notificaciones sobre el resultado de una apuesta | Como apostador quiero poder marcar las notificaciones recibidas por la aplicación como leídas para llevar un control sobre las notificaciones que van llegando de la aplicación. | @c.villamilc   |
