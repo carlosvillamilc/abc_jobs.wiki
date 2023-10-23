@@ -8,9 +8,8 @@
 * [Velocity chart](Velocity-chart)
 * [Value chart](Value-chart)
 
-#### Semana 1
+#### Semana 2
 
-* [Sprint Backlog y asignación por integrante](Sprint-Backlog-y-asignación-por-integrante)
 * [Flujo de trabajo y estrategia de versionamiento Semana 2](Flujo-de-trabajo-y-estrategia-de-versionamiento-Semana-2)
 * [Burndown chart Semana 2](Burndown-chart-Semana-2)
 * [Velocity chart Semana 2](Velocity-chart-Semana-2)
