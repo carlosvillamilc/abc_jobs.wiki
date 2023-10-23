@@ -1,5 +1,5 @@
-#### [Home](Home)
-
+## [Home](Home)
+### Sprint 1
 #### Semana 1
 
 * [Sprint Backlog y asignación por integrante](Sprint-Backlog-y-asignación-por-integrante)
