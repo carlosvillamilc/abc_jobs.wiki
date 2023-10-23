@@ -7,3 +7,14 @@
 * [Burndown chart](Burndown-chart)
 * [Velocity chart](Velocity-chart)
 * [Value chart](Value-chart)
+
+#### Semana 1
+
+* [Sprint Backlog y asignación por integrante](Sprint-Backlog-y-asignación-por-integrante)
+* [Flujo de trabajo y estrategia de versionamiento Semana 2](Flujo-de-trabajo-y-estrategia-de-versionamiento-Semana-2)
+* [Burndown chart Semana 2](Burndown-chart-Semana-2)
+* [Velocity chart Semana 2](Velocity-chart-Semana-2)
+* [Value chart Semana 2](Value-chart-Semana-2)
+* [Releaseburndown chart](Releaseburndown-chart)
+* [Codecoverage chart](Codecoverage-chart)
+* [Retrospectiva](Retrospectiva)
