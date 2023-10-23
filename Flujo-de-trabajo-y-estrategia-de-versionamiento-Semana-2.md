@@ -9,28 +9,31 @@ Al finalizar cada sprint se generará un tag con un número de versión.
 
 
 
-VERSIONES:
+**VERSIONES:**
 
-| APLICACIÓN WEB |
-| -------------- |
-| VERSIÓN        | CONTENIDO |
-| 1.0.0          | Login |
-|                | Logout |
-|                | Creación de usuarios de tipo candidato |
-|                | Creación de usuarios de tipo empresa |
-|                | Edición de candidatos |
-|                | Edición de empresas |
-|                | Modificación de estado de disponibilidad de un candidato |
-|                | Visualización de currículo de candidatos |
-|                | Eliminación del perfil de un candidato |
+**APLICACIÓN WEB:**
+
+| **VERSIÓN** | **CONTENIDO**                                            |
+|-------------|----------------------------------------------------------|
+| 1.0.0       | Login                                                    |
+|             | Logout                                                   |
+|             | Creación de usuarios de tipo candidato                   |
+|             | Creación de usuarios de tipo empresa                     |
+|             | Edición de candidatos                                    |
+|             | Edición de empresas                                      |
+|             | Modificación de estado de disponibilidad de un candidato |
+|             | Visualización de currículo de candidatos                 |
+|             | Eliminación del perfil de un candidato                   |
 
 
 
 
-| APLICACIÓN MÓVIL |
-| ---------------- |
-| VERSIÓN          | CONTENIDO |
-| 1.0.0            | Login |
-|                  | Logout |
-|                  | Creación de usuarios de tipo candidato |
-|                  | Creación de usuarios de tipo empresa |
+
+**APLICACIÓN MÓVIL:**
+
+| **VERSIÓN** | **CONTENIDO**                           |
+|-------------|-----------------------------------------|
+| 1.0.0       | Login                                   |
+|             | Logout                                  |
+|             | Creación de usuarios de tipo candidato  |
+|             | Creación de usuarios de tipo empresa    |
