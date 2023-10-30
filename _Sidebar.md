@@ -19,8 +19,8 @@
 * [Retrospectiva](Retrospectiva)
 
 ### Sprint 2
-#### Semana 2
+#### Semana 3
 
-* [Burndown chart Semana 2](Burndown-chart-Semana-2)
-* [Velocity chart Semana 2](Velocity-chart-Semana-2)
-* [Value chart Semana 2](Value-chart-Semana-2)
+* [Burndown chart Semana 3](Burndown-chart-Semana-3)
+* [Velocity chart Semana 3](Velocity-chart-Semana-3)
+* [Value chart Semana 3](Value-chart-Semana-3)
