@@ -21,7 +21,7 @@
 ### Sprint 2
 #### Semana 3
 
-* [Flujo de trabajo y estrategia de versionamiento Semana 3](Flujo-de trabajo-y-estrategia-de-versionamiento-Semana-3)
+* [Flujo de trabajo y estrategia de versionamiento Semana 3](Flujo-de-trabajo-y-estrategia-de-versionamiento-Semana-3)
 * [Burndown chart Semana 3](Burndown-chart-Semana-3)
 * [Velocity chart Semana 3](Velocity-chart-Semana-3)
 * [Value chart Semana 3](Value-chart-Semana-3)
