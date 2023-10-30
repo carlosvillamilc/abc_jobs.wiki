@@ -26,7 +26,7 @@ Versionamiento previsto para Sprint 2:
 |             | Modificación de estado de disponibilidad de un candidato |
 |             | Visualización de currículo de candidatos                 |
 |             | Eliminación del perfil de un candidato                   |
-| 2.0.0       | Creación de proyectos por parte de una empresa           |
+| 1.0.1       | Creación de proyectos por parte de una empresa           |
 |             | Visualización de proyectos creados por una empresa       |
 |             | Generación de listado de candidatos sugeridos            |
 |             | Visualización de listado de candidatos sugeridos con filtros       |
