@@ -45,3 +45,5 @@ Versionamiento previsto para Sprint 2:
 |             | Logout                                  |
 |             | Creación de usuarios de tipo candidato  |
 |             | Creación de usuarios de tipo empresa    |
+|             | Establecer disponibilidad de candidato  |
+|             | Borrar información de candidato         |       
