@@ -25,3 +25,13 @@
 * [Burndown chart Semana 3](Burndown-chart-Semana-3)
 * [Velocity chart Semana 3](Velocity-chart-Semana-3)
 * [Value chart Semana 3](Value-chart-Semana-3)
+
+#### Semana 4
+
+* [Flujo de trabajo y estrategia de versionamiento Semana 4](Flujo-de-trabajo-y-estrategia-de-versionamiento-Semana-4)
+* [Burndown chart Semana 4](Burndown-chart-Semana-4)
+* [Velocity chart Semana 4](Velocity-chart-Semana-4)
+* [Value chart Semana 4](Value-chart-Semana-4)
+* [Releaseburndown chart Semana 4](Releaseburndown-chart-Semana-4)
+* [Codecoverage chart Semana 4](Codecoverage-chart-Semana-4)
+* [Retrospectiva Semana 4](Retrospectiva-Semana-4)
