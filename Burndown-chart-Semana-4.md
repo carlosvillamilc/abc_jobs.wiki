@@ -1,1 +1,1 @@
-![image](https://github.com/carlosvillamilc/abc_jobs/assets/98656753/e74f8f73-0dfe-4047-8ed7-0670246fb710)
+![image](https://github.com/carlosvillamilc/abc_jobs/assets/98656753/b9242a14-6dd8-4936-aa7c-e9f3bce36a8e)
