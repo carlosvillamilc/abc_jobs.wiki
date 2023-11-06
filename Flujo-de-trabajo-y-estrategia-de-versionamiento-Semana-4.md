@@ -6,3 +6,46 @@ Flujo de trabajo en Gitflow para "ABC jobs":
 * Preparación de Lanzamiento: Cuando se esté listo para un lanzamiento, se crea una rama `release/` desde develop.
 * Lanzamiento: Tras finalizar los ajustes finales en la rama `release/`, esta se fusiona en `master`. Luego, se crea una etiqueta con la versión en master.
 * Correcciones Urgentes: Si se encuentra un error crítico en producción, se crea una rama `fix/`desde la rama en la que se encontró el error, se soluciona el error, y luego se fusiona en develop (y posiblemente en la rama release/ si aún está activa).
+
+**VERSIONES:**
+
+Estrategia de versionamiento aplicada: **Versiones por número**
+
+Al finalizar cada sprint se generará un tag con un número de versión.
+
+Versionamiento que se previo para Sprint 2:
+
+**APLICACIÓN WEB:**
+
+| **VERSIÓN** | **CONTENIDO**                                            |
+|-------------|----------------------------------------------------------|
+| 1.0.0       | Login                                                    |
+|             | Logout                                                   |
+|             | Creación de usuarios de tipo candidato                   |
+|             | Creación de usuarios de tipo empresa                     |
+|             | Edición de candidatos                                    |
+|             | Edición de empresas                                      |
+|             | Modificación de estado de disponibilidad de un candidato |
+|             | Visualización de currículo de candidatos                 |
+|             | Eliminación del perfil de un candidato                   |
+| 1.0.1       | Creación de proyectos por parte de una empresa           |
+|             | Visualización de proyectos creados por una empresa       |
+|             | Generación de listado de candidatos sugeridos            |
+|             | Visualización de listado de candidatos sugeridos con filtros       |
+|             | Visualización de listado de candidatos preseleccionados  |
+|             | Visualización del detalle de un candidato                |
+|             | Autenticación con servicio de GCP                        |
+
+
+
+
+**APLICACIÓN MÓVIL:**
+
+| **VERSIÓN** | **CONTENIDO**                           |
+|-------------|-----------------------------------------|
+| 1.0.0       | Login                                   |
+|             | Logout                                  |
+|             | Creación de usuarios de tipo candidato  |
+|             | Creación de usuarios de tipo empresa    |
+|             | Establecer disponibilidad de candidato  |
+|             | Borrar información de candidato         |       
