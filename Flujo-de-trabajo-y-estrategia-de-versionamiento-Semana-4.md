@@ -7,6 +7,8 @@ Flujo de trabajo en Gitflow para "ABC jobs":
 * Lanzamiento: Tras finalizar los ajustes finales en la rama `release/`, esta se fusiona en `master`. Luego, se crea una etiqueta con la versión en master.
 * Correcciones Urgentes: Si se encuentra un error crítico en producción, se crea una rama `fix/`desde la rama en la que se encontró el error, se soluciona el error, y luego se fusiona en develop (y posiblemente en la rama release/ si aún está activa).
 
+No obstante y dado que aun no se realiza el lanzamiento, para el desarrollo de cada nueva funcionalidad y para la corrección de errores o problemas de funcionamiento, se generarán nuevas ramas desde Develop.  Al terminar el desarrollo o corrección y verificar su correcto funcionamiento, dicha rama se fusionará con Develop.
+
 **VERSIONES:**
 
 Estrategia de versionamiento aplicada: **Versiones por número**
