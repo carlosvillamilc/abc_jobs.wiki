@@ -61,3 +61,4 @@
 * [Codecoverage chart Semana 7](Codecoverage-chart-Semana-7)
 * [Retrospectiva Semana 7](Retrospectiva-Semana-7)
 * [Instructivo de usuario](Instructivo-de-usuario)
+* [Documentación técnica del producto](Documentación-técnica-del-producto)
