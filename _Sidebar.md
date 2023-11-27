@@ -50,3 +50,7 @@
 * [Burndown chart Semana 6](Burndown-chart-Semana-6)
 * [Velocity chart Semana 6](Velocity-chart-Semana-6)
 * [Value chart Semana 6](Value-chart-Semana-6)
+
+#### Semana 7
+
+* [Flujo de trabajo y estrategia de versionamiento Semama 7](Flujo-de-trabajo-y-estrategia-de-versionamiento-Semana7)
