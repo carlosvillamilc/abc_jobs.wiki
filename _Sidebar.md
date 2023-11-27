@@ -54,3 +54,9 @@
 #### Semana 7
 
 * [Flujo de trabajo y estrategia de versionamiento Semama 7](Flujo-de-trabajo-y-estrategia-de-versionamiento-Semana7)
+* [Burndown chart Semana 7](Burndown-chart-Semana-7)
+* [Velocity chart Semana 7](Velocity-chart-Semana-7)
+* [Value chart Semana 7](Value-chart-Semana-7)
+* [Releaseburndown chart Semana 7](Releaseburndown-chart-Semana-7)
+* [Codecoverage chart Semana 7](Codecoverage-chart-Semana-7)
+* [Retrospectiva Semana 7](Retrospectiva-Semana-7)
