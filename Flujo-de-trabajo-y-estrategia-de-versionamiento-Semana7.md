@@ -49,6 +49,7 @@ Versionamiento después de terminar Sprint 3:
 |             | Consultar los resultados de las pruebas realizadas a un candidato para un perfil|
 |             | Consultar los resultados de las pruebas realizadas por un candidato para las diferentes empresas y perfiles|
 |             | Consultar detalle de las entrevistas                     |
+|             | Evaluar desempeño de recurso contratado                  |
 
 
 
@@ -69,3 +70,5 @@ Versionamiento después de terminar Sprint 3:
 |1.0.2        | Programación de entrevistas con candidatos|
 |             | Visualización de detalle de entrevistas |
 |             | Consultar resultados de entrevistas presentadas por un candidato|
+|             | Seleccionar candidato para un proyecto  |
+|             | Evaluar desempeño de recurso contratado |
