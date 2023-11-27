@@ -60,4 +60,4 @@
 * [Releaseburndown chart Semana 7](Releaseburndown-chart-Semana-7)
 * [Codecoverage chart Semana 7](Codecoverage-chart-Semana-7)
 * [Retrospectiva Semana 7](Retrospectiva-Semana-7)
-* [Instructivo de usuario](Instructico-de-usuario)
+* [Instructivo de usuario](Instructivo-de-usuario)
